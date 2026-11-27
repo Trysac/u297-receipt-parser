@@ -4,8 +4,10 @@ Parse receipts from OCR text with explicit rules and no model. The library extra
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-receipt-parser
+pip install "git+https://github.com/Trysac/u297-receipt-parser"
 ```
 
 The package has no runtime dependencies outside the Python standard library.
